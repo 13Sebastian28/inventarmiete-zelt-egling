@@ -1,0 +1,25 @@
+{
+  "name": "Inventarmiete Zelt Egling GbR",
+  "short_name": "Inventarmiete",
+  "description": "Kalender und Verwaltung für die Inventarmiete der Zelt Egling GbR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f7f9",
+  "theme_color": "#0798c8",
+  "lang": "de-DE",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
